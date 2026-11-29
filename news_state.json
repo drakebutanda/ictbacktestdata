@@ -1,9 +1,9 @@
 {
-  "ts": "2026-11-29 08:33 UTC",
+  "ts": "2026-11-29 17:37 UTC",
   "feeds_live": 5,
   "headlines": 98,
   "recent": 0,
-  "avg_sentiment": 0.031,
+  "avg_sentiment": 0.08,
   "burst": false,
   "mood": "neutral",
   "top": [
@@ -16,16 +16,16 @@
       "s": 0.82
     },
     {
+      "t": "How to limit kids\u2019 smartphone use at home\u2014and raise happier, more successful children, from a psychiatrist",
+      "s": 0.82
+    },
+    {
       "t": "Africa\u2019s richest man is taking his mega-refinery public in a blockbuster IPO",
       "s": 0.81
     },
     {
       "t": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts",
       "s": -0.8
-    },
-    {
-      "t": "I\u2019m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-      "s": -0.77
     }
   ]
 }
