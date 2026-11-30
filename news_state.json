@@ -1,22 +1,22 @@
 {
-  "ts": "2026-11-29 23:55 UTC",
+  "ts": "2026-11-30 07:52 UTC",
   "feeds_live": 5,
   "headlines": 98,
   "recent": 3,
-  "avg_sentiment": -0.293,
+  "avg_sentiment": 0.235,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump\u2019s Washington",
-      "s": -0.46
+      "t": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+      "s": 0.53
     },
     {
-      "t": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-      "s": -0.42
+      "t": "Nvidia-backed Sakana AI CEO says foundation models are among history\u2019s fastest-depreciating assets",
+      "s": 0.18
     },
     {
-      "t": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "t": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
       "s": 0.0
     }
   ]
