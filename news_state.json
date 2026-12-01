@@ -1,31 +1,31 @@
 {
-  "ts": "2026-11-30 21:08 UTC",
+  "ts": "2026-12-01 10:36 UTC",
   "feeds_live": 5,
-  "headlines": 99,
-  "recent": 11,
-  "avg_sentiment": 0.086,
-  "burst": true,
+  "headlines": 97,
+  "recent": 6,
+  "avg_sentiment": -0.114,
+  "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
-      "s": 0.84
+      "t": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+      "s": -0.68
     },
     {
-      "t": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
-      "s": 0.73
+      "t": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+      "s": 0.6
     },
     {
-      "t": "U.S. crude oil posts biggest monthly loss since March 2020",
-      "s": -0.72
+      "t": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "s": -0.36
     },
     {
-      "t": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-      "s": 0.27
-    },
-    {
-      "t": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "t": "\u2018We lawyered up\u2019: My sister emptied my parents\u2019 $1.8 million estate. Here\u2019s how she did it.",
       "s": -0.18
+    },
+    {
+      "t": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
+      "s": -0.06
     }
   ]
 }
