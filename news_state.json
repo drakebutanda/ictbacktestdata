@@ -1,15 +1,31 @@
 {
-  "ts": "2026-12-02 08:41 UTC",
+  "ts": "2026-12-03 11:13 UTC",
   "feeds_live": 5,
-  "headlines": 97,
-  "recent": 1,
-  "avg_sentiment": -0.241,
-  "burst": false,
+  "headlines": 98,
+  "recent": 8,
+  "avg_sentiment": -0.215,
+  "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "s": -0.24
+      "t": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+      "s": -0.71
+    },
+    {
+      "t": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+      "s": -0.59
+    },
+    {
+      "t": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
+      "s": -0.48
+    },
+    {
+      "t": "Modi\u2019s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
+      "s": 0.4
+    },
+    {
+      "t": "Why Salesforce\u2019s stock is falling hard in the wake of earnings",
+      "s": -0.25
     }
   ]
 }
