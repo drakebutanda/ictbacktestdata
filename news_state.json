@@ -1,27 +1,31 @@
 {
-  "ts": "2026-12-04 07:43 UTC",
+  "ts": "2026-12-04 16:49 UTC",
   "feeds_live": 5,
   "headlines": 97,
-  "recent": 4,
-  "avg_sentiment": -0.251,
-  "burst": false,
+  "recent": 12,
+  "avg_sentiment": 0.086,
+  "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-      "s": -0.51
+      "t": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
+      "s": -0.82
     },
     {
-      "t": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-      "s": -0.49
+      "t": "We're ringing the register on some shares of our biggest winner this week",
+      "s": 0.72
     },
     {
-      "t": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-      "s": 0.0
+      "t": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "s": -0.59
     },
     {
-      "t": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-      "s": 0.0
+      "t": "\u2018We have $4,000 a month in interest we don\u2019t even touch\u2019: I\u2019m 66 and financially secure. Why is it so hard to spend money?",
+      "s": 0.55
+    },
+    {
+      "t": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
+      "s": 0.49
     }
   ]
 }
