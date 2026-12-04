@@ -1,31 +1,31 @@
 {
-  "ts": "2026-12-04 16:49 UTC",
+  "ts": "2026-12-04 23:45 UTC",
   "feeds_live": 5,
-  "headlines": 97,
-  "recent": 12,
-  "avg_sentiment": 0.086,
+  "headlines": 99,
+  "recent": 10,
+  "avg_sentiment": 0.106,
   "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
-      "s": -0.82
-    },
-    {
-      "t": "We're ringing the register on some shares of our biggest winner this week",
-      "s": 0.72
-    },
-    {
-      "t": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-      "s": -0.59
-    },
-    {
-      "t": "\u2018We have $4,000 a month in interest we don\u2019t even touch\u2019: I\u2019m 66 and financially secure. Why is it so hard to spend money?",
-      "s": 0.55
-    },
-    {
       "t": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
       "s": 0.49
+    },
+    {
+      "t": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "s": 0.48
+    },
+    {
+      "t": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+      "s": 0.34
+    },
+    {
+      "t": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols",
+      "s": -0.23
+    },
+    {
+      "t": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "s": -0.18
     }
   ]
 }
