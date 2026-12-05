@@ -1,19 +1,27 @@
 {
-  "ts": "2026-12-05 07:20 UTC",
+  "ts": "2026-12-05 16:59 UTC",
   "feeds_live": 5,
   "headlines": 99,
-  "recent": 2,
-  "avg_sentiment": 0.0,
+  "recent": 4,
+  "avg_sentiment": -0.103,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
-      "s": 0.0
+      "t": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+      "s": -0.53
     },
     {
-      "t": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
-      "s": 0.0
+      "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "s": 0.27
+    },
+    {
+      "t": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "s": -0.18
+    },
+    {
+      "t": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "s": 0.03
     }
   ]
 }
