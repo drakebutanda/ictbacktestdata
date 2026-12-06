@@ -1,27 +1,15 @@
 {
-  "ts": "2026-12-06 16:57 UTC",
-  "feeds_live": 5,
-  "headlines": 99,
-  "recent": 4,
-  "avg_sentiment": -0.134,
+  "ts": "2026-12-06 23:12 UTC",
+  "feeds_live": 4,
+  "headlines": 89,
+  "recent": 1,
+  "avg_sentiment": -0.273,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
-      "s": -0.53
-    },
-    {
-      "t": "\u2018I\u2019m appalled\u2019: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-      "s": 0.0
-    },
-    {
-      "t": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
-      "s": 0.0
-    },
-    {
-      "t": "5 big things we're watching in the stock market in the week ahead",
-      "s": 0.0
+      "t": "I\u2019ve studied over 200 kids\u2014these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
+      "s": -0.27
     }
   ]
 }
