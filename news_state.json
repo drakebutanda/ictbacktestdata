@@ -1,15 +1,19 @@
 {
-  "ts": "2026-12-05 23:07 UTC",
+  "ts": "2026-12-06 07:06 UTC",
   "feeds_live": 5,
   "headlines": 99,
-  "recent": 1,
-  "avg_sentiment": 0.0,
+  "recent": 2,
+  "avg_sentiment": 0.044,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
-      "s": 0.0
+      "t": "AI is changing engineering\u2019s grunt work. Could that help solve its skills shortage?",
+      "s": 0.36
+    },
+    {
+      "t": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "s": -0.27
     }
   ]
 }
