@@ -1,15 +1,19 @@
 {
-  "ts": "2026-12-06 23:12 UTC",
-  "feeds_live": 4,
-  "headlines": 89,
-  "recent": 1,
-  "avg_sentiment": -0.273,
+  "ts": "2026-12-07 07:43 UTC",
+  "feeds_live": 5,
+  "headlines": 98,
+  "recent": 2,
+  "avg_sentiment": -0.064,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "I\u2019ve studied over 200 kids\u2014these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
-      "s": -0.27
+      "t": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "s": -0.13
+    },
+    {
+      "t": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
+      "s": 0.0
     }
   ]
 }
