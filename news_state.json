@@ -1,31 +1,19 @@
 {
-  "ts": "2026-12-07 21:40 UTC",
+  "ts": "2026-12-08 07:31 UTC",
   "feeds_live": 5,
   "headlines": 100,
-  "recent": 15,
-  "avg_sentiment": 0.156,
-  "burst": true,
+  "recent": 2,
+  "avg_sentiment": -0.199,
+  "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "s": 0.77
+      "t": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+      "s": -0.6
     },
     {
-      "t": "Uncle Nearest whiskey founders charged in $250 million fraud",
-      "s": -0.68
-    },
-    {
-      "t": "A growing share of retirees say they saved far too little \u2014 and rising costs are hitting hard",
-      "s": 0.65
-    },
-    {
-      "t": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "s": 0.56
-    },
-    {
-      "t": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
-      "s": 0.49
+      "t": "Treasury yields little changed ahead of Fed\u2019s December meeting",
+      "s": 0.2
     }
   ]
 }
