@@ -1,31 +1,23 @@
 {
-  "ts": "2026-12-08 20:13 UTC",
-  "feeds_live": 5,
-  "headlines": 98,
-  "recent": 15,
-  "avg_sentiment": -0.108,
-  "burst": true,
+  "ts": "2026-12-09 05:28 UTC",
+  "feeds_live": 4,
+  "headlines": 88,
+  "recent": 3,
+  "avg_sentiment": 0.064,
+  "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-      "s": -0.64
+      "t": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "s": 0.54
     },
     {
-      "t": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "s": -0.64
+      "t": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+      "s": -0.27
     },
     {
-      "t": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-      "s": -0.56
-    },
-    {
-      "t": "Tired of AI whiplash? Buy these 4 \u2018chokepoint\u2019 stocks instead, according to one fund manager.",
-      "s": -0.44
-    },
-    {
-      "t": "Trump failed to stop rising trade deficits \u2014 but there\u2019s a big silver lining for the U.S. economy",
-      "s": -0.41
+      "t": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "s": -0.08
     }
   ]
 }
