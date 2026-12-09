@@ -1,23 +1,31 @@
 {
-  "ts": "2026-12-09 05:28 UTC",
-  "feeds_live": 4,
-  "headlines": 88,
-  "recent": 3,
-  "avg_sentiment": 0.064,
-  "burst": false,
+  "ts": "2026-12-09 20:32 UTC",
+  "feeds_live": 5,
+  "headlines": 99,
+  "recent": 15,
+  "avg_sentiment": -0.023,
+  "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-      "s": 0.54
+      "t": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "s": -0.69
     },
     {
-      "t": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-      "s": -0.27
+      "t": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
+      "s": 0.64
     },
     {
-      "t": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
-      "s": -0.08
+      "t": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+      "s": -0.56
+    },
+    {
+      "t": "Nvidia prioritized growth over governance. Now it's paying the price",
+      "s": 0.38
+    },
+    {
+      "t": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+      "s": 0.38
     }
   ]
 }
