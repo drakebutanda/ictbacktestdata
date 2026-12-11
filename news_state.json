@@ -1,31 +1,31 @@
 {
-  "ts": "2026-12-11 03:13 UTC",
+  "ts": "2026-12-11 20:40 UTC",
   "feeds_live": 5,
-  "headlines": 97,
-  "recent": 0,
-  "avg_sentiment": 0.008,
-  "burst": false,
+  "headlines": 98,
+  "recent": 10,
+  "avg_sentiment": -0.071,
+  "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-      "s": 0.87
+      "t": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+      "s": 0.74
     },
     {
-      "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-      "s": -0.8
+      "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "s": -0.71
     },
     {
-      "t": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "s": 0.69
+      "t": "Nvidia\u2019s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+      "s": -0.44
     },
     {
-      "t": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
-      "s": -0.69
+      "t": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "s": -0.27
     },
     {
-      "t": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-      "s": -0.65
+      "t": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "s": 0.18
     }
   ]
 }
