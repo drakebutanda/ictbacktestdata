@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-12 10:56 UTC",
+  "ts": "2026-12-13 02:42 UTC",
   "feeds_live": 5,
-  "headlines": 99,
+  "headlines": 100,
   "recent": 0,
-  "avg_sentiment": 0.037,
+  "avg_sentiment": -0.012,
   "burst": false,
   "mood": "neutral",
   "top": [
@@ -12,8 +12,12 @@
       "s": -0.8
     },
     {
-      "t": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
-      "s": 0.74
+      "t": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
+      "s": -0.79
+    },
+    {
+      "t": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+      "s": -0.74
     },
     {
       "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
@@ -22,10 +26,6 @@
     {
       "t": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
       "s": 0.69
-    },
-    {
-      "t": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
-      "s": 0.65
     }
   ]
 }
