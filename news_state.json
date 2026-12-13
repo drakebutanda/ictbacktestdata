@@ -1,31 +1,27 @@
 {
-  "ts": "2026-12-13 02:42 UTC",
+  "ts": "2026-12-13 17:21 UTC",
   "feeds_live": 5,
   "headlines": 100,
-  "recent": 0,
-  "avg_sentiment": -0.012,
+  "recent": 4,
+  "avg_sentiment": -0.282,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-      "s": -0.8
+      "t": "The No. 1 deathbed regret\u2014and what people often don't understand about success until the end, according to a hospice nurse",
+      "s": -0.46
     },
     {
-      "t": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-      "s": -0.79
+      "t": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?",
+      "s": -0.44
     },
     {
-      "t": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-      "s": -0.74
+      "t": "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
+      "s": -0.13
     },
     {
-      "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-      "s": -0.71
-    },
-    {
-      "t": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "s": 0.69
+      "t": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "s": -0.1
     }
   ]
 }
