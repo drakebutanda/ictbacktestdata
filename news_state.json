@@ -1,31 +1,23 @@
 {
-  "ts": "2026-12-14 07:38 UTC",
+  "ts": "2026-12-15 04:53 UTC",
   "feeds_live": 5,
-  "headlines": 99,
-  "recent": 5,
-  "avg_sentiment": 0.142,
+  "headlines": 97,
+  "recent": 3,
+  "avg_sentiment": -0.219,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
-      "s": 0.57
+      "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "s": -0.67
     },
     {
-      "t": "Microsoft president warns lack of public trust could hold back AI innovation",
-      "s": 0.49
+      "t": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "s": 0.56
     },
     {
-      "t": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-      "s": -0.23
-    },
-    {
-      "t": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-      "s": -0.13
-    },
-    {
-      "t": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-      "s": 0.0
+      "t": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+      "s": -0.54
     }
   ]
 }
