@@ -1,31 +1,31 @@
 {
-  "ts": "2026-12-16 12:16 UTC",
+  "ts": "2026-12-16 21:37 UTC",
   "feeds_live": 5,
-  "headlines": 98,
-  "recent": 11,
-  "avg_sentiment": 0.021,
+  "headlines": 100,
+  "recent": 16,
+  "avg_sentiment": -0.013,
   "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "Can I ask for more severance pay? I\u2019m scared they\u2019ll just fire me.",
-      "s": -0.72
+      "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "s": -0.79
     },
     {
-      "t": "Can the government, and billions of dollars, make flying safer and more efficient?",
-      "s": 0.71
-    },
-    {
-      "t": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-      "s": 0.56
+      "t": "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
+      "s": 0.64
     },
     {
       "t": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
       "s": 0.49
     },
     {
-      "t": "The \u2018godfather\u2019 of technical analysis expected a stock-market correction. What he sees now is worse.",
-      "s": -0.48
+      "t": "I\u2019m an ER doctor. Here\u2019s what to do if your doctor is distracted and your symptoms get brushed off.",
+      "s": -0.34
+    },
+    {
+      "t": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "s": -0.3
     }
   ]
 }
