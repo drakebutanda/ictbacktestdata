@@ -1,15 +1,31 @@
 {
-  "ts": "2026-12-18 07:58 UTC",
+  "ts": "2026-12-18 14:55 UTC",
   "feeds_live": 5,
-  "headlines": 98,
-  "recent": 1,
-  "avg_sentiment": 0.0,
-  "burst": false,
+  "headlines": 99,
+  "recent": 15,
+  "avg_sentiment": 0.11,
+  "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
-      "s": 0.0
+      "t": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+      "s": 0.71
+    },
+    {
+      "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "s": 0.46
+    },
+    {
+      "t": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "s": -0.44
+    },
+    {
+      "t": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+      "s": 0.44
+    },
+    {
+      "t": "For the first time since the 1930s, more people left the U.S. than moved here. Here\u2019s what it means for Social Security.",
+      "s": 0.34
     }
   ]
 }
