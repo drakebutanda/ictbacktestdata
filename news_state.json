@@ -1,31 +1,27 @@
 {
-  "ts": "2026-12-17 21:04 UTC",
+  "ts": "2026-12-18 01:20 UTC",
   "feeds_live": 5,
-  "headlines": 99,
-  "recent": 13,
-  "avg_sentiment": 0.052,
-  "burst": true,
+  "headlines": 98,
+  "recent": 4,
+  "avg_sentiment": 0.0,
+  "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "s": -0.78
+      "t": "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "s": -0.18
     },
     {
-      "t": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
-      "s": 0.64
+      "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "s": 0.18
     },
     {
-      "t": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-      "s": 0.53
+      "t": "Nike\u2019s earnings test Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
+      "s": 0.0
     },
     {
-      "t": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-      "s": -0.44
-    },
-    {
-      "t": "How Friday\u2019s record $9 trillion \u2018triple witching\u2019 could clear a path for a monster year-end rally",
-      "s": 0.38
+      "t": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "s": 0.0
     }
   ]
 }
