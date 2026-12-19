@@ -1,31 +1,15 @@
 {
-  "ts": "2026-12-18 23:30 UTC",
+  "ts": "2026-12-19 04:51 UTC",
   "feeds_live": 5,
   "headlines": 100,
-  "recent": 5,
-  "avg_sentiment": 0.117,
+  "recent": 1,
+  "avg_sentiment": -0.586,
   "burst": false,
-  "mood": "neutral",
+  "mood": "risk-off",
   "top": [
     {
-      "t": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
-      "s": 0.59
-    },
-    {
-      "t": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-      "s": 0.0
-    },
-    {
-      "t": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "s": 0.0
-    },
-    {
-      "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "s": 0.0
-    },
-    {
-      "t": "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
-      "s": 0.0
+      "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "s": -0.59
     }
   ]
 }
