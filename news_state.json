@@ -1,15 +1,15 @@
 {
-  "ts": "2026-12-19 04:51 UTC",
+  "ts": "2026-12-19 10:36 UTC",
   "feeds_live": 5,
   "headlines": 100,
   "recent": 1,
-  "avg_sentiment": -0.586,
+  "avg_sentiment": 0.44,
   "burst": false,
-  "mood": "risk-off",
+  "mood": "risk-on",
   "top": [
     {
-      "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "s": -0.59
+      "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "s": 0.44
     }
   ]
 }
