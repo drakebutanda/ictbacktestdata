@@ -1,15 +1,31 @@
 {
-  "ts": "2026-12-19 10:36 UTC",
+  "ts": "2026-12-19 15:46 UTC",
   "feeds_live": 5,
   "headlines": 100,
-  "recent": 1,
-  "avg_sentiment": 0.44,
-  "burst": false,
-  "mood": "risk-on",
+  "recent": 9,
+  "avg_sentiment": 0.269,
+  "burst": true,
+  "mood": "neutral",
   "top": [
+    {
+      "t": "You're not a bad person if you feel weird about a friend's big work win, says expert\u2014here's how to handle it",
+      "s": 0.71
+    },
+    {
+      "t": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table",
+      "s": 0.64
+    },
     {
       "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
       "s": 0.44
+    },
+    {
+      "t": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+      "s": 0.4
+    },
+    {
+      "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "s": 0.28
     }
   ]
 }
