@@ -1,19 +1,15 @@
 {
-  "ts": "2026-12-20 01:46 UTC",
+  "ts": "2026-12-20 07:51 UTC",
   "feeds_live": 5,
   "headlines": 100,
   "recent": 0,
-  "avg_sentiment": 0.055,
+  "avg_sentiment": 0.073,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
       "t": "Airlines bet on the rich like never before to fuel profits for years to come",
       "s": 0.84
-    },
-    {
-      "t": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-      "s": -0.83
     },
     {
       "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
@@ -26,6 +22,10 @@
     {
       "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "s": -0.71
+    },
+    {
+      "t": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "s": 0.69
     }
   ]
 }
