@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-20 07:51 UTC",
+  "ts": "2026-12-20 14:18 UTC",
   "feeds_live": 5,
   "headlines": 100,
-  "recent": 0,
-  "avg_sentiment": 0.073,
-  "burst": false,
+  "recent": 11,
+  "avg_sentiment": 0.138,
+  "burst": true,
   "mood": "neutral",
   "top": [
     {
@@ -12,20 +12,20 @@
       "s": 0.84
     },
     {
-      "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-      "s": -0.8
+      "t": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+      "s": 0.79
     },
     {
-      "t": "You're not a bad person if you feel weird about a friend's big work win, says expert\u2014here's how to handle it",
-      "s": 0.71
+      "t": "Can stocks pull off a Christmas miracle like we haven\u2019t seen in 18 years?",
+      "s": 0.74
     },
     {
       "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "s": -0.71
     },
     {
-      "t": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "s": 0.69
+      "t": "Stocks just surged out of correction territory \u2014 why that\u2019s actually bad news for the bulls",
+      "s": -0.54
     }
   ]
 }
