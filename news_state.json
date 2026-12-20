@@ -1,27 +1,15 @@
 {
-  "ts": "2026-12-20 19:13 UTC",
-  "feeds_live": 4,
-  "headlines": 80,
-  "recent": 4,
-  "avg_sentiment": -0.188,
+  "ts": "2026-12-20 23:18 UTC",
+  "feeds_live": 5,
+  "headlines": 100,
+  "recent": 1,
+  "avg_sentiment": -0.34,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "Anthropic to block Claude from being used to pretrain new AI models",
-      "s": -0.44
-    },
-    {
-      "t": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-      "s": -0.26
-    },
-    {
-      "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "s": -0.05
-    },
-    {
-      "t": "3 big things we're watching in the holiday-shortened trading week ahead",
-      "s": 0.0
+      "t": "SpaceX aborts Starship test flight due to fuel leak",
+      "s": -0.34
     }
   ]
 }
