@@ -1,23 +1,31 @@
 {
-  "ts": "2026-12-19 22:54 UTC",
+  "ts": "2026-12-20 01:46 UTC",
   "feeds_live": 5,
   "headlines": 100,
-  "recent": 3,
-  "avg_sentiment": -0.253,
+  "recent": 0,
+  "avg_sentiment": 0.055,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
+      "t": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "s": 0.84
+    },
+    {
+      "t": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "s": -0.83
+    },
+    {
+      "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "s": -0.8
+    },
+    {
+      "t": "You're not a bad person if you feel weird about a friend's big work win, says expert\u2014here's how to handle it",
+      "s": 0.71
+    },
+    {
       "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "s": -0.71
-    },
-    {
-      "t": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "s": -0.2
-    },
-    {
-      "t": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "s": 0.15
     }
   ]
 }
