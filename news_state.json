@@ -1,15 +1,27 @@
 {
-  "ts": "2026-12-20 23:18 UTC",
+  "ts": "2026-12-21 05:09 UTC",
   "feeds_live": 5,
   "headlines": 100,
-  "recent": 1,
-  "avg_sentiment": -0.34,
+  "recent": 4,
+  "avg_sentiment": -0.517,
   "burst": false,
-  "mood": "neutral",
+  "mood": "risk-off",
   "top": [
     {
-      "t": "SpaceX aborts Starship test flight due to fuel leak",
-      "s": -0.34
+      "t": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "s": -0.84
+    },
+    {
+      "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "s": -0.71
+    },
+    {
+      "t": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+      "s": -0.32
+    },
+    {
+      "t": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "s": -0.2
     }
   ]
 }
