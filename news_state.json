@@ -1,27 +1,31 @@
 {
-  "ts": "2026-12-21 05:09 UTC",
+  "ts": "2026-12-21 14:51 UTC",
   "feeds_live": 5,
   "headlines": 100,
-  "recent": 4,
-  "avg_sentiment": -0.517,
-  "burst": false,
-  "mood": "risk-off",
+  "recent": 8,
+  "avg_sentiment": -0.001,
+  "burst": true,
+  "mood": "neutral",
   "top": [
     {
       "t": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
       "s": -0.84
     },
     {
-      "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "s": -0.71
+      "t": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
+      "s": 0.84
     },
     {
-      "t": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
-      "s": -0.32
+      "t": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "s": -0.66
     },
     {
-      "t": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "s": -0.2
+      "t": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "s": 0.25
+    },
+    {
+      "t": "Treasury yields rise as holiday-shortened week begins",
+      "s": 0.2
     }
   ]
 }
