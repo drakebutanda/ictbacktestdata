@@ -1,31 +1,31 @@
 {
-  "ts": "2026-12-21 14:51 UTC",
+  "ts": "2026-12-21 22:28 UTC",
   "feeds_live": 5,
   "headlines": 100,
-  "recent": 8,
-  "avg_sentiment": -0.001,
+  "recent": 12,
+  "avg_sentiment": -0.005,
   "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-      "s": -0.84
+      "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+      "s": -0.95
     },
     {
-      "t": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
-      "s": 0.84
+      "t": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
+      "s": 0.61
     },
     {
-      "t": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "s": -0.66
+      "t": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+      "s": 0.53
     },
     {
-      "t": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-      "s": 0.25
+      "t": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "s": -0.44
     },
     {
-      "t": "Treasury yields rise as holiday-shortened week begins",
-      "s": 0.2
+      "t": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "s": 0.3
     }
   ]
 }
