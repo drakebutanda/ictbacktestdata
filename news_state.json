@@ -1,31 +1,27 @@
 {
-  "ts": "2026-12-21 22:28 UTC",
+  "ts": "2026-12-22 03:45 UTC",
   "feeds_live": 5,
-  "headlines": 100,
-  "recent": 12,
-  "avg_sentiment": -0.005,
-  "burst": true,
+  "headlines": 99,
+  "recent": 4,
+  "avg_sentiment": -0.384,
+  "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+      "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
       "s": -0.95
     },
     {
-      "t": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
-      "s": 0.61
+      "t": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+      "s": -0.69
     },
     {
-      "t": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+      "t": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
       "s": 0.53
     },
     {
-      "t": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "s": -0.44
-    },
-    {
-      "t": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-      "s": 0.3
+      "t": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "s": -0.42
     }
   ]
 }
