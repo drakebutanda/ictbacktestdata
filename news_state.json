@@ -1,31 +1,31 @@
 {
-  "ts": "2026-12-23 15:40 UTC",
+  "ts": "2026-12-23 21:12 UTC",
   "feeds_live": 5,
-  "headlines": 98,
+  "headlines": 100,
   "recent": 10,
-  "avg_sentiment": 0.103,
+  "avg_sentiment": 0.173,
   "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
-      "s": 0.54
+      "t": "I don\u2019t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+      "s": 0.73
     },
     {
-      "t": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "s": 0.53
+      "t": "It pays to book your spring-break flight now \u2014 yes, during the holidays \u2014 if you use this travel hack",
+      "s": 0.65
     },
     {
-      "t": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-      "s": -0.45
-    },
-    {
-      "t": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+      "t": "Meta headlines Citi\u2019s list of top tech picks for 2027 \u2014\u00a0alongside these under-the-radar stocks",
       "s": 0.2
     },
     {
-      "t": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
-      "s": 0.15
+      "t": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+      "s": 0.2
+    },
+    {
+      "t": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "s": -0.05
     }
   ]
 }
