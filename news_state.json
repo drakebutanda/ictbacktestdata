@@ -1,31 +1,31 @@
 {
-  "ts": "2026-12-22 19:05 UTC",
+  "ts": "2026-12-23 00:18 UTC",
   "feeds_live": 5,
   "headlines": 99,
-  "recent": 10,
-  "avg_sentiment": -0.076,
-  "burst": true,
+  "recent": 6,
+  "avg_sentiment": 0.121,
+  "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-      "s": -0.64
+      "t": "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
+      "s": 0.66
     },
     {
-      "t": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "s": -0.6
+      "t": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+      "s": 0.36
     },
     {
-      "t": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-      "s": 0.42
+      "t": "Jim Cramer identifies 5 stock market \u2018no-fly zones\u2019 for investors to avoid",
+      "s": -0.3
     },
     {
-      "t": "Why Jim Cramer is warming up to the idea of owning Elon Musk\u2019s SpaceX",
-      "s": 0.15
+      "t": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+      "s": 0.0
     },
     {
-      "t": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
-      "s": -0.1
+      "t": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+      "s": 0.0
     }
   ]
 }
