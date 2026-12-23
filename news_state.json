@@ -1,15 +1,31 @@
 {
-  "ts": "2026-12-23 07:00 UTC",
+  "ts": "2026-12-23 15:40 UTC",
   "feeds_live": 5,
   "headlines": 98,
-  "recent": 1,
-  "avg_sentiment": 0.0,
-  "burst": false,
+  "recent": 10,
+  "avg_sentiment": 0.103,
+  "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
-      "s": 0.0
+      "t": "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
+      "s": 0.54
+    },
+    {
+      "t": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "s": 0.53
+    },
+    {
+      "t": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+      "s": -0.45
+    },
+    {
+      "t": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+      "s": 0.2
+    },
+    {
+      "t": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
+      "s": 0.15
     }
   ]
 }
