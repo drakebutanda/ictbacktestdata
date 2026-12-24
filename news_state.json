@@ -1,18 +1,30 @@
 {
-  "ts": "2026-12-24 10:02 UTC",
+  "ts": "2026-12-24 17:37 UTC",
   "feeds_live": 5,
-  "headlines": 98,
-  "recent": 2,
-  "avg_sentiment": 0.0,
-  "burst": false,
+  "headlines": 97,
+  "recent": 9,
+  "avg_sentiment": 0.127,
+  "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
-      "s": 0.0
+      "t": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "s": 0.62
     },
     {
-      "t": "Kourtney Kardashian and Travis Barker\u2019s $43 million property portfolio",
+      "t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "s": 0.49
+    },
+    {
+      "t": "Is it fair to ask a family member for a loan right before Christmas?",
+      "s": 0.32
+    },
+    {
+      "t": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "s": -0.3
+    },
+    {
+      "t": "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019",
       "s": 0.0
     }
   ]
