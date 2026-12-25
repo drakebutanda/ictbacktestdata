@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-25 17:35 UTC",
+  "ts": "2026-12-25 22:42 UTC",
   "feeds_live": 5,
   "headlines": 97,
   "recent": 0,
-  "avg_sentiment": 0.033,
+  "avg_sentiment": 0.02,
   "burst": false,
   "mood": "neutral",
   "top": [
@@ -16,16 +16,16 @@
       "s": 0.78
     },
     {
-      "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "s": -0.71
-    },
-    {
       "t": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
       "s": 0.69
     },
     {
       "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
       "s": -0.67
+    },
+    {
+      "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "s": -0.66
     }
   ]
 }
