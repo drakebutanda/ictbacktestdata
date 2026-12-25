@@ -1,15 +1,31 @@
 {
-  "ts": "2026-12-25 10:14 UTC",
+  "ts": "2026-12-25 17:35 UTC",
   "feeds_live": 5,
   "headlines": 97,
-  "recent": 1,
-  "avg_sentiment": 0.0,
+  "recent": 0,
+  "avg_sentiment": 0.033,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "Johnny Depp\u2019s property portfolio: From L.A. and the Bahamas to a French estate",
-      "s": 0.0
+      "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "s": -0.8
+    },
+    {
+      "t": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+      "s": 0.78
+    },
+    {
+      "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "s": -0.71
+    },
+    {
+      "t": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "s": 0.69
+    },
+    {
+      "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "s": -0.67
     }
   ]
 }
