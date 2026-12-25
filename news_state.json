@@ -1,26 +1,14 @@
 {
-  "ts": "2026-12-24 22:42 UTC",
+  "ts": "2026-12-25 02:57 UTC",
   "feeds_live": 5,
   "headlines": 97,
-  "recent": 4,
-  "avg_sentiment": 0.122,
+  "recent": 1,
+  "avg_sentiment": 0.0,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
-      "s": 0.78
-    },
-    {
-      "t": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "s": -0.3
-    },
-    {
-      "t": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-      "s": 0.0
-    },
-    {
-      "t": "Business is booming in the year-round Christmas town",
+      "t": "Copper faces a $332 billion mining investment gap even as prices slide",
       "s": 0.0
     }
   ]
