@@ -1,31 +1,19 @@
 {
-  "ts": "2026-12-26 09:40 UTC",
+  "ts": "2026-12-26 16:11 UTC",
   "feeds_live": 5,
   "headlines": 97,
-  "recent": 0,
-  "avg_sentiment": 0.031,
+  "recent": 2,
+  "avg_sentiment": 0.627,
   "burst": false,
-  "mood": "neutral",
+  "mood": "risk-on",
   "top": [
     {
-      "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-      "s": -0.8
-    },
-    {
-      "t": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+      "t": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
       "s": 0.78
     },
     {
-      "t": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "s": 0.69
-    },
-    {
-      "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "s": -0.67
-    },
-    {
-      "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "s": -0.66
+      "t": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year",
+      "s": 0.48
     }
   ]
 }
