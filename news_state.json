@@ -1,31 +1,15 @@
 {
-  "ts": "2026-12-27 14:25 UTC",
+  "ts": "2026-12-27 19:33 UTC",
   "feeds_live": 5,
   "headlines": 99,
-  "recent": 7,
-  "avg_sentiment": 0.122,
+  "recent": 1,
+  "avg_sentiment": 0.0,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "I\u2019ve worked with over 1,000 kids. The best way to help when your child is nervous\u2014at every age",
-      "s": 0.78
-    },
-    {
-      "t": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "s": 0.57
-    },
-    {
-      "t": "Wall Street\u2019s big year-end worry: Will Santa skip town for the 4th year in a row?",
-      "s": -0.44
-    },
-    {
-      "t": "Don\u2019t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-      "s": -0.42
-    },
-    {
-      "t": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-      "s": 0.36
+      "t": "The stock market hasn\u2019t bottomed yet. Here\u2019s why I\u2019m buying anyway.",
+      "s": 0.0
     }
   ]
 }
