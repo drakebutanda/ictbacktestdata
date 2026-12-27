@@ -1,31 +1,19 @@
 {
-  "ts": "2026-12-27 00:30 UTC",
+  "ts": "2026-12-27 06:58 UTC",
   "feeds_live": 5,
   "headlines": 97,
-  "recent": 0,
-  "avg_sentiment": 0.012,
+  "recent": 2,
+  "avg_sentiment": -0.339,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-      "s": -0.8
+      "t": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "s": -0.38
     },
     {
-      "t": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
-      "s": 0.78
-    },
-    {
-      "t": "Coinbase says hackers exploited bug to steal corporate cash",
-      "s": -0.74
-    },
-    {
-      "t": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "s": 0.69
-    },
-    {
-      "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "s": -0.67
+      "t": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "s": -0.3
     }
   ]
 }
