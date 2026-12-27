@@ -1,23 +1,31 @@
 {
-  "ts": "2026-12-26 20:44 UTC",
+  "ts": "2026-12-27 00:30 UTC",
   "feeds_live": 5,
   "headlines": 97,
-  "recent": 3,
-  "avg_sentiment": 0.118,
+  "recent": 0,
+  "avg_sentiment": 0.012,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "s": 0.28
+      "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "s": -0.8
     },
     {
-      "t": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
-      "s": 0.08
+      "t": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+      "s": 0.78
     },
     {
-      "t": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
-      "s": 0.0
+      "t": "Coinbase says hackers exploited bug to steal corporate cash",
+      "s": -0.74
+    },
+    {
+      "t": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "s": 0.69
+    },
+    {
+      "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "s": -0.67
     }
   ]
 }
