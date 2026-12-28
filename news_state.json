@@ -1,27 +1,31 @@
 {
-  "ts": "2026-12-27 23:39 UTC",
+  "ts": "2026-12-28 05:53 UTC",
   "feeds_live": 5,
   "headlines": 98,
-  "recent": 4,
-  "avg_sentiment": 0.011,
+  "recent": 0,
+  "avg_sentiment": -0.009,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
+      "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "s": -0.85
+    },
+    {
       "t": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
       "s": 0.82
+    },
+    {
+      "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "s": -0.8
     },
     {
       "t": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
       "s": -0.77
     },
     {
-      "t": "Trump says he will let export-control bill become law without his signature",
-      "s": 0.0
-    },
-    {
-      "t": "2 big things we're watching in the stock market in the week ahead",
-      "s": 0.0
+      "t": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "s": 0.69
     }
   ]
 }
