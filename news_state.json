@@ -1,22 +1,30 @@
 {
-  "ts": "2026-12-30 05:55 UTC",
+  "ts": "2026-12-30 14:00 UTC",
   "feeds_live": 5,
   "headlines": 100,
-  "recent": 3,
-  "avg_sentiment": -0.068,
+  "recent": 6,
+  "avg_sentiment": 0.019,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
-      "s": -0.62
+      "t": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "s": -0.36
     },
     {
-      "t": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
-      "s": 0.42
+      "t": "My brother kindly took in our father \u2014 but now he\u2019s evicting my sisters from our family home. What can I do?",
+      "s": 0.27
     },
     {
-      "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "t": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "s": 0.2
+    },
+    {
+      "t": "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
+      "s": 0.0
+    },
+    {
+      "t": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
       "s": 0.0
     }
   ]
