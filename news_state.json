@@ -1,31 +1,31 @@
 {
-  "ts": "2026-12-30 14:00 UTC",
+  "ts": "2026-12-30 20:41 UTC",
   "feeds_live": 5,
   "headlines": 100,
-  "recent": 6,
-  "avg_sentiment": 0.019,
-  "burst": false,
+  "recent": 14,
+  "avg_sentiment": -0.076,
+  "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "t": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "s": -0.54
+    },
+    {
+      "t": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
+      "s": -0.53
+    },
+    {
+      "t": "Stocks got cheaper in 2026 without falling. But don\u2019t get too excited yet.",
+      "s": 0.51
+    },
+    {
+      "t": "\u2018I found him researching a trip to Japan\u2019: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+      "s": -0.48
+    },
+    {
+      "t": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "s": -0.36
-    },
-    {
-      "t": "My brother kindly took in our father \u2014 but now he\u2019s evicting my sisters from our family home. What can I do?",
-      "s": 0.27
-    },
-    {
-      "t": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "s": 0.2
-    },
-    {
-      "t": "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
-      "s": 0.0
-    },
-    {
-      "t": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "s": 0.0
     }
   ]
 }
