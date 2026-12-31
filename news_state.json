@@ -1,19 +1,31 @@
 {
-  "ts": "2026-12-31 09:11 UTC",
+  "ts": "2026-12-31 17:47 UTC",
   "feeds_live": 5,
   "headlines": 99,
-  "recent": 2,
-  "avg_sentiment": 0.18,
-  "burst": false,
+  "recent": 11,
+  "avg_sentiment": 0.038,
+  "burst": true,
   "mood": "neutral",
   "top": [
     {
-      "t": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-      "s": 0.2
+      "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "s": 0.74
     },
     {
-      "t": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "s": 0.16
+      "t": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "s": -0.36
+    },
+    {
+      "t": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "s": -0.32
+    },
+    {
+      "t": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+      "s": -0.28
+    },
+    {
+      "t": "Energy investing outlook for 2027: Four themes to watch",
+      "s": 0.27
     }
   ]
 }
