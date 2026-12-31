@@ -1,19 +1,19 @@
 {
-  "ts": "2026-12-31 01:35 UTC",
+  "ts": "2026-12-31 09:11 UTC",
   "feeds_live": 5,
-  "headlines": 100,
+  "headlines": 99,
   "recent": 2,
-  "avg_sentiment": -0.595,
+  "avg_sentiment": 0.18,
   "burst": false,
-  "mood": "risk-off",
+  "mood": "neutral",
   "top": [
     {
-      "t": "Inside India newsletter: Gold\u2019s worst drop since 2013 puts India\u2019s booming loan industry at risk",
-      "s": -0.81
+      "t": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+      "s": 0.2
     },
     {
-      "t": "Kering CEO\u2019s remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way",
-      "s": -0.38
+      "t": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "s": 0.16
     }
   ]
 }
