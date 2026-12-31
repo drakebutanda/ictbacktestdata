@@ -1,31 +1,23 @@
 {
-  "ts": "2026-12-31 17:47 UTC",
+  "ts": "2026-12-31 23:23 UTC",
   "feeds_live": 5,
   "headlines": 99,
-  "recent": 11,
-  "avg_sentiment": 0.038,
-  "burst": true,
+  "recent": 3,
+  "avg_sentiment": -0.022,
+  "burst": false,
   "mood": "neutral",
   "top": [
-    {
-      "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "s": 0.74
-    },
     {
       "t": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
       "s": -0.36
     },
     {
-      "t": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-      "s": -0.32
+      "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "s": 0.29
     },
     {
-      "t": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-      "s": -0.28
-    },
-    {
-      "t": "Energy investing outlook for 2027: Four themes to watch",
-      "s": 0.27
+      "t": "Trump hikes Canada auto tariffs to 35%",
+      "s": 0.0
     }
   ]
 }
