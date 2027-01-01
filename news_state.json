@@ -1,27 +1,15 @@
 {
-  "ts": "2027-01-01 15:42 UTC",
+  "ts": "2027-01-01 22:04 UTC",
   "feeds_live": 5,
   "headlines": 99,
-  "recent": 4,
-  "avg_sentiment": -0.167,
+  "recent": 1,
+  "avg_sentiment": -0.417,
   "burst": false,
-  "mood": "neutral",
+  "mood": "risk-off",
   "top": [
     {
-      "t": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "s": -0.6
-    },
-    {
-      "t": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "s": -0.36
-    },
-    {
-      "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-      "s": 0.29
-    },
-    {
-      "t": "My brother took in our father \u2014 but now he\u2019s evicting my two sisters from our family home. What can I do?",
-      "s": 0.0
+      "t": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "s": -0.42
     }
   ]
 }
