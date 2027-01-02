@@ -1,15 +1,19 @@
 {
-  "ts": "2027-01-01 22:04 UTC",
+  "ts": "2027-01-02 03:15 UTC",
   "feeds_live": 5,
   "headlines": 99,
-  "recent": 1,
-  "avg_sentiment": -0.417,
+  "recent": 2,
+  "avg_sentiment": -0.117,
   "burst": false,
-  "mood": "risk-off",
+  "mood": "neutral",
   "top": [
     {
-      "t": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "s": -0.42
+      "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "s": -0.36
+    },
+    {
+      "t": "Trump says the U.S. has launched airstrikes against Iran",
+      "s": 0.13
     }
   ]
 }
