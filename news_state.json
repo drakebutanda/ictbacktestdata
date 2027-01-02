@@ -1,18 +1,22 @@
 {
-  "ts": "2027-01-02 03:15 UTC",
+  "ts": "2027-01-02 11:15 UTC",
   "feeds_live": 5,
-  "headlines": 99,
-  "recent": 2,
-  "avg_sentiment": -0.117,
+  "headlines": 100,
+  "recent": 3,
+  "avg_sentiment": -0.027,
   "burst": false,
   "mood": "neutral",
   "top": [
     {
-      "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
       "s": -0.36
     },
     {
-      "t": "Trump says the U.S. has launched airstrikes against Iran",
+      "t": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+      "s": 0.15
+    },
+    {
+      "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
       "s": 0.13
     }
   ]
